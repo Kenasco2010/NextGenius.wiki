@@ -2,11 +2,11 @@
 ## **Welcome to the NextGenius wiki!**
 Next Genius is an online platform that matches African sports talents to Scouts all over the world!
 
-**Contribution to Repo!**
-_Required_
-OS: Ubuntu 14.04
-Language: Javascript.
-Framework: Meteor.
-Database: Mongodb.
-Text Editor: Sublime Text, Atom, Webstorm.
+### **Contribution to Repo!**
+**_Required_**
+* OS: Ubuntu 14.04
+* Language: Javascript.
+* Framework: Meteor.
+* Database: Mongodb.
+* Text Editor: Sublime Text, Atom, Webstorm.
 
